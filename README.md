@@ -21,7 +21,7 @@
  
 ### 🛠️ Teknolojiler
  
-**Backend & Veri**
+<h4>Backend &amp; Veri</h4>
 <p>
   <img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white" />
   <img src="https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" />
@@ -30,13 +30,13 @@
   <img src="https://img.shields.io/badge/MSSQL-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" />
   <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" />
 </p>
-**Frontend**
+<h4>Frontend</h4>
 <p>
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
   <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
 </p>
-**Raporlama & Otomasyon**
+<h4>Raporlama &amp; Otomasyon</h4>
 <p>
   <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" />
   <img src="https://img.shields.io/badge/DevExpress-FF7200?style=for-the-badge&logoColor=white" />
@@ -44,7 +44,7 @@
   <img src="https://img.shields.io/badge/VBA-867DB1?style=for-the-badge&logo=microsoft&logoColor=white" />
   <img src="https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white" />
 </p>
-**AI**
+<h4>AI</h4>
 <p>
   <img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white" />
   <img src="https://img.shields.io/badge/Machine_Learning-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" />
@@ -70,7 +70,7 @@
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dogukankosan&layout=compact&theme=radical&hide_border=true" />
 </p>
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=dogukankosan&theme=react-dark&hide_border=true" />
+  <img src="https://ghchart.rshah.org/409ba5/dogukankosan" alt="Katkı Grafiği" />
 </p>
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=dogukankosan&label=Profil+Görüntülenme&color=blue&style=flat" />
