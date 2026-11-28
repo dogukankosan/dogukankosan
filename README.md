@@ -6,7 +6,7 @@
   <a href="https://www.linkedin.com/in/dogukan-kosan/"><img src="https://img.shields.io/badge/LinkedIn-Doğukan%20Koşan-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   <a href="mailto:admin@dogukankosan.com"><img src="https://img.shields.io/badge/E--posta-admin@dogukankosan.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 </p>
----
+
  
 ### 🚀 Hakkımda
  
