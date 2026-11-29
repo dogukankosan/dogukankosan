@@ -14,7 +14,7 @@
 - 🔗 ERP ve muhasebe sistemleri için REST servisleri ve entegrasyonlar yazıyorum
 - ⚡ SQL sorgu optimizasyonu, Excel-VBA otomasyonları ve kurumsal raporlama çözümleri üretiyorum
 - 📊 Power BI, SQL Server ve Excel ile veri analizi ve raporlama yapıyorum
-- 🤖 Uygulamalara yapay zekâ (OpenAI) entegrasyonları geliştiriyorum
+- 🤖 Uygulamalara yapay zekâ (Google Gemini, Stability AI) entegrasyonları geliştiriyorum
 - 🖥️ Sunucu, ağ ve sistem yönetimi tarafında PowerShell ile otomasyonlar kuruyorum
 - 🧪 Gerçek senaryolara uygun, sürdürülebilir ve uç durumlara dayanıklı yazılımlar tasarlıyorum
 ---
@@ -46,8 +46,8 @@
 </p>
 <h4>AI</h4>
 <p>
-  <img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white" />
-  <img src="https://img.shields.io/badge/Machine_Learning-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" />
+  <img src="https://img.shields.io/badge/Google_Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" />
+  <img src="https://img.shields.io/badge/Stability_AI-000000?style=for-the-badge&logoColor=white" />
 </p>
 
  
@@ -55,11 +55,12 @@
  
 | Proje | Açıklama |
 |---|---|
-| [Logo_J-Platform_Rest_Service](https://github.com/dogukankosan/Logo_J-Platform_Rest_Service) | Logo J-Platform ERP için REST servis entegrasyonu |
-| [LogoWhatsappEntegrasyon](https://github.com/dogukankosan/LogoWhatsappEntegrasyon) | Logo ERP – WhatsApp entegrasyonu |
-| [Veritabani_Otomatik_Yedekleme](https://github.com/dogukankosan/Veritabani_Otomatik_Yedekleme) | SQL Server otomatik yedekleme aracı |
-| [RestaurantApiProject](https://github.com/dogukankosan/RestaurantApiProject) | ASP.NET Core Web API ile restoran yönetimi |
-| [MyWebSite](https://github.com/dogukankosan/MyWebSite) | Kişisel portfolyo sitesi |
+| [Logo_J-Platform_Rest_Service](https://github.com/dogukankosan/Logo_J-Platform_Rest_Service) | Logo J-Platform REST API ile muhasebe fişi, malzeme yönetimi ve Excel'den toplu aktarım |
+| [LogoMutabakat](https://github.com/dogukankosan/LogoMutabakat) | Logo ERP cari mutabakatlarını PDF olarak e-posta ve WhatsApp ile gönderip yanıtları toplayan uygulama |
+| [LogoWhatsappEntegrasyon](https://github.com/dogukankosan/LogoWhatsappEntegrasyon) | Logo ERP siparişlerini WhatsApp (Twilio) ve e-posta ile müşteriye ileten çözüm |
+| [UTSLogoEntegrasyon](https://github.com/dogukankosan/UTSLogoEntegrasyon) | Logo ERP ile Sağlık Bakanlığı ÜTS entegrasyonu (Web API + masaüstü uygulama) |
+| [ELOGOAPIEntegrasyon](https://github.com/dogukankosan/ELOGOAPIEntegrasyon) | e-Logo'dan e-Fatura / e-Arşiv belgelerini Logo Bulut ERP'ye aktaran API ve panel |
+| [SecurityGuard](https://github.com/dogukankosan/SecurityGuard) | RDP ve SQL Server açık Windows sunucular için saldırı engelleme ve izleme aracı |
  
 ---
  
